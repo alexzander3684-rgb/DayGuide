@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>DayGuide</title>
+  <link rel="stylesheet" href="/static/style.css" />
+  <link rel="manifest" href="/static/manifest.json" />
+</head>
+<body>
+
+<div id="app">
+  <div class="overlay"></div>
+
+  <div class="content">
+
+    <div class="day-progress">
+      <div id="dayProgress" class="day-progress-fill"></div>
+    </div>
+
+    <h1 id="greeting"></h1>
+    <p id="subGreeting"></p>
+
+    <button id="startDayBtn" class="btn">Start my day</button>
+
+    <div id="quote" class="quote"></div>
+
+    <div class="card focus-flow">
+      <div class="flow previous">◀ Previous</div>
+      <div class="flow now">● Now</div>
+      <div class="flow next">▶ Next</div>
+    </div>
+
+    <div class="card">
+      <div class="label">INTENTION</div>
+      <div id="intention" class="text" contenteditable="true">
+        What matters most today?
+      </div>
+    </div>
+
+    <button id="doneBtn" class="btn subtle">I’m done for today</button>
+
+  </div>
+
+  <div class="settings-btn" id="settingsBtn">⚙️</div>
+
+  <!-- SETTINGS -->
+  <div id="settings" class="settings hidden">
+    <div class="settings-box">
+      <h2>Settings</h2>
+
+      <label><input type="checkbox" id="voiceToggle"> Voice guidance</label><br><br>
+      <label><input type="checkbox" id="notifyToggle"> Notifications</label><br><br>
+
+      <button onclick="subscribe('free')">Free</button>
+      <button onclick="subscribe('basic')">$9 / month</button>
+      <button onclick="subscribe('pro')">$15 / month</button><br><br>
+
+      <button onclick="cancel()">Cancel subscription</button><br><br>
+      <button id="closeSettings">Close</button>
+    </div>
+  </div>
+
+</div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
